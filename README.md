@@ -15,4 +15,4 @@ Features include:
 
 ## Author
 Chas
-"# NumberGuessingGame" 
+"NumberGuessingGame" 
